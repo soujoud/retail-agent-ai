@@ -51,6 +51,8 @@ streamlit run app.py
 
 ### 1. Analyse des ventes (SQL) et diagnostic du rayon en difficulté
 <img width="912" height="528" alt="" src="https://github.com/user-attachments/assets/97e326a3-245d-4962-a210-43a0ad608b54" />
+### 2. Recommandations opérationnelles issues du guide retail (RAG)
+<img width="848" height="475" alt="Capture d’écran 2026-12-03 à 01 45 01" src="https://github.com/user-attachments/assets/7578ae99-39ea-418a-84f7-8b4ae30289f5" />
 
 ---
 
