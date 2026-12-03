@@ -47,6 +47,10 @@ pip install langchain langchain-groq langgraph streamlit groq
 export GROQ_API_KEY="votre_cle_api_groq"
 streamlit run app.py
 ```
+## 🖼️ Captures d'écran de l'application
+
+### 1. Analyse des ventes (SQL) et diagnostic du rayon en difficulté
+<img width="912" height="528" alt="" src="https://github.com/user-attachments/assets/97e326a3-245d-4962-a210-43a0ad608b54" />
 
 ---
 
