@@ -56,6 +56,41 @@ streamlit run app.py
 <img width="848" height="475" alt="Capture d’écran 2026-12-03 à 01 45 01" src="https://github.com/user-attachments/assets/7578ae99-39ea-418a-84f7-8b4ae30289f5" />
 
 ---
+## 📂 Structure du dépôt (Évolution V1 → V2)
+
+* **`app.py` (Version 1 — MVP initial) :**
+  * Boucle agentique *ReAct* avec **LangGraph** et **Groq API**.
+  * Croisement des ventes **SQLite** et du guide merchandising (**RAG**).
+  * Interface conversationnelle **Streamlit**.
+
+* **`appA.py` (Version 2 — Version sécurisée & multi-tours) :**
+  * **Mémoire conversationnelle (`MemorySaver`) :** Gestion des dialogues multi-tours.
+  * **Sécurité Text-to-SQL :** Validation des requêtes et ouverture de SQLite en **lecture seule (`mode=ro`)**.
+  * **Performance :** Mise en cache (`@st.cache_resource`) pour éviter les réinitialisations.
+
+---
+
+## 🛠️ Stack Technique
+* **Orchestration & Mémoire :** `LangGraph` (`create_react_agent`, `MemorySaver`)
+* **Modèle de Langage (LLM) :** `Groq API` (température à `0`)
+* **Données Structurées :** `SQLite` en lecture seule (`mode=ro`)
+* **Base Documentaire :** RAG sur les procédures merchandising
+* **Interface :** `Streamlit`
+
+---
+
+## 🚀 Installation et exécution
+
+```bash
+git clone https://github.com
+cd retail-agent-ai
+python3 -m venv venv
+source venv/bin/activate
+pip install langchain langchain-groq langgraph streamlit groq
+
+export GROQ_API_KEY="votre_cle_api_groq"
+streamlit run appA.py
+```
 
 ## 👤 Auteur
 **Nasima Melyani** — MBA Big Data & Intelligence Artificielle (ESG Paris) | Spécialiste Data, Produit & IA Générative
